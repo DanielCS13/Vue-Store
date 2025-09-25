@@ -1,0 +1,8 @@
+/* Estilos base que complementan Tailwind */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Eliminamos estilos que puedan interferir con Tailwind */

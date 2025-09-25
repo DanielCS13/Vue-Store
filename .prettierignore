@@ -1,0 +1,21 @@
+# Archivos y carpetas a ignorar por Prettier
+node_modules/
+dist/
+build/
+coverage/
+
+# Archivos de configuración
+package-lock.json
+yarn.lock
+.env*
+
+# Archivos de build
+*.min.js
+*.min.css
+
+# Archivos de log
+*.log
+
+# Archivos temporales
+.DS_Store
+Thumbs.db
