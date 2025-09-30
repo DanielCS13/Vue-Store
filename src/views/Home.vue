@@ -22,7 +22,7 @@
             </div>
         </main>
 
-        <FeaturedProducts />
+        <FeaturedProducts :information="true" />
     </div>
 </template>
 

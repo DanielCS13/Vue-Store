@@ -4,6 +4,7 @@ import VueRouter from 'vue-router'
 // Importar vistas principales
 const Home = () => import('@/views/Home.vue')
 const NotFound = () => import('@/views/NotFound.vue')
+const Products = () => import('@/views/Products.vue')
 
 Vue.use(VueRouter)
 
@@ -24,6 +25,15 @@ const routes = [
     meta: {
       title: 'Página no encontrada',
       description: 'La página que buscas no existe'
+    }
+  },
+  {
+    path: '/products',
+    name: 'Products',
+    component: Products,
+    meta: {
+      title: 'Productos',
+      description: 'Lista de productos disponibles'
     }
   },
   {

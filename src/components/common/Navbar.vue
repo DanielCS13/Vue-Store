@@ -22,30 +22,17 @@
             >
               Productos
             </router-link>
-            <router-link 
+            <!-- <router-link 
               to="/about" 
               class="px-3 py-2 rounded-md text-sm font-medium "
             >
               Acerca de
-            </router-link>
+            </router-link> -->
           </div>
         </div>
         
         <!-- Search Bar -->
-        <div class="hidden md:block flex-1 max-w-xs mx-4">
-          <div class="relative">
-            <input 
-              type="text" 
-              placeholder="Buscar productos..." 
-              class="w-full text-white bg-red-50 border-none rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-300 focus:bg-blue-800"
-            />
-            <button class="absolute right-2 top-1/2 transform -translate-y-1/2 ">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
-              </svg>
-            </button>
-          </div>
-        </div>
+        <SearchBarComponent />
         
         <!-- User Actions -->
         <div class="flex items-center space-x-4">
@@ -63,7 +50,7 @@
         
         <!-- Mobile menu button -->
         <div class="md:hidden">
-          <button class="bg-blue-700 inline-flex items-center justify-center p-2 rounded-md text-white hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white">
+          <button class="inline-flex items-center justify-center p-2 rounded-md text-white focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
             </svg>
@@ -75,7 +62,12 @@
 </template>
 
 <script>
+import SearchBarComponent from '@/components/common/SearchBar.vue'
+
 export default {
   name: 'NavbarComponent',
+  components: {
+    SearchBarComponent
+  }
 }
 </script>
